@@ -1,1 +1,0 @@
-# Foodics Virtual Printer
